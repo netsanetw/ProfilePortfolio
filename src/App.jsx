@@ -13,10 +13,10 @@ function App() {
   return (
     <>
 
-  <Home/>
-  <Skill/>
-  <Education/>
-  <About/>
+      <section id="home"><Home /></section>
+      <section id="education"><Education /></section>
+      <section id="skills"><Skill /></section>        {/* ← MUST have this id */}
+      <section id="about"><About /></section>
 
 
 
